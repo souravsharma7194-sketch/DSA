@@ -1,0 +1,72 @@
+ARRAYS
+                            
+                   Q1.REVERSE AN ARRAY.
+
+
+function reverseArr(arr){
+    
+    let left = 0;
+    let right = arr.length-1;
+    
+    while(right > left){
+        [arr[left], arr[right]] = [arr[right], arr[left]];
+        left ++ 
+        right -- 
+    }
+    
+    return arr;
+    
+}
+
+console.log(reverseArr([1, 2, 3, 4, 5]))
+
+
+                            Q2.MOVE ZEROES IN THE END.
+                 
+
+function moveZeroes(arr){
+  let index = 0;
+
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] !== 0) {
+      arr[index] = arr[i];
+      index++;
+    }
+  }
+
+  while (index < arr.length) {
+    arr[index] = 0;
+    index++;
+  }
+
+  return arr;
+}
+
+
+function moveZerosToLeft(arr) {
+  let index = arr.length - 1;
+
+  // Step 1: Move non-zero elements to the right
+  for (let i = arr.length - 1; i >= 0; i--) {
+    if (arr[i] !== 0) {
+      arr[index] = arr[i];
+      index--;
+    }
+  }
+
+  // Step 2: Fill remaining positions with zero
+  while (index >= 0) {
+    arr[index] = 0;
+    index--;
+  }
+
+  return arr;
+}
+
+console.log(moveZerosToLeft([0, 1, 0, 3, 12]));
+
+
+
+
+Q3.Remove duplicates from a sorted array(in -place).
+
