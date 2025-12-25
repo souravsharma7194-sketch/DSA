@@ -95,7 +95,56 @@ function findMinMax(arr){
 console.log(findMinMax([2,3,4,5,6,7,8,9,10]))
 
 
-Q4.ROTATE ARRAY BY K.
+Q.FLAT ARRAY;
+
+
+
+
+// input arr [1,[2],3,[4,5,6],7,8,9]
+// output arr [1,2,3,4,5,6,7,8,9]
+
+
+function flatArr(arr){
+    
+    for(let i = 0; i < arr.length; i++){
+if(typeof arr[i] == "object"){
+
+flatArr(arr[i]);
+
+}else{
+    
+    console.log(arr[i],arr)
+    }
+    }
+    }
+    console.log(flatArr([1,[2],3,[4,[5,6]],7,8,9]))
+
+Q.find max consecutive Array.
+
+
+function consNums(arr){
+    let count = 1;
+    let max = 0;
+    
+    for(let i = 0; i < arr.length; i++){
+        if(arr[i] + 1 == arr[i+1]){
+            count ++;
+            if(count > max){
+            max = count;  
+                
+            }
+            
+            }else{
+            count = 1;
+            
+        }
+        
+    }
+    return {max,count}
+    
+}
+console.log(consNums([1,2,3,4,5,4,6,8,9,10,11,12]));
+
 
 
 
