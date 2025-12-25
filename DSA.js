@@ -68,5 +68,35 @@ console.log(moveZerosToLeft([0, 1, 0, 3, 12]));
 
 
 
-Q3.Remove duplicates from a sorted array(in -place).
+Q3.Find the Largest and Smallest Element in an Array.
+
+
+
+
+function findMinMax(arr){
+    
+    let min = arr[0];
+    let max = arr[0];
+    
+    for(let i = 1; i < arr.length; i++){
+        if(min > arr[i]){
+            min = arr[i];
+            
+        }if(arr[i] > max){
+            
+            max = arr[i];
+            
+        }
+    }
+    
+    return {max,min}
+    
+}
+console.log(findMinMax([2,3,4,5,6,7,8,9,10]))
+
+
+Q4.ROTATE ARRAY BY K.
+
+
+
 
